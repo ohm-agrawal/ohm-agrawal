@@ -44,6 +44,8 @@ Electronics and Telecommunication Engineering graduate with hands-on experience 
 
 ## Academic projects
 
+[Explore my embedded systems projects](https://github.com/ohm-agrawal/Embedded-Systems)
+
 - **Remotely Operated Heavy Machinery using SCADA LabVIEW - Final Year Project:** Built a laser-cut crane controlled through a LabVIEW SCADA HMI and PS4 controller; used ESP32-based servo control and relayed onboard webcam video through Raspberry Pi/Raspbian.
 - **Agritech IoT Soil-Monitoring System:** Led IoT hardware work for a NodeMCU ESP8266-based soil-monitoring system measuring temperature, humidity, moisture, nitrogen, phosphorus, and potassium.
 - **Prosthetic Arm using EMG Sensor - Hackathon:** Developed a 3D-printed prosthetic-arm prototype using an EMG sensor, Arduino Uno, and servo motors.
