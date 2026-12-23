@@ -34,23 +34,50 @@ Electronics and Telecommunication Engineering graduate with hands-on experience 
 - Integrated environmental and soil sensors for temperature, humidity, moisture, nitrogen, phosphorus, and potassium measurement into an IoT hardware platform for soil nutrient measurement and organized farming.
 - Supported hardware-to-server data transfer, database communication, edge-case handling, and output-accuracy checks.
 
-## Selected academic projects
+## Technical skills
 
-| Project | What I built |
-| --- | --- |
-| Remote-controlled crane | A laser-cut crane with ESP32 servo control, a LabVIEW operator interface and a live video feed from a Raspberry Pi. |
-| Soil monitoring system | I led the hardware work on an ESP8266 system that measured soil moisture, temperature, humidity and nutrient levels. |
-| EMG-controlled prosthetic arm | A 3D-printed prototype that used an Arduino Uno to translate muscle signals into servo movement. |
+- **Embedded & Firmware:** nRF5340, nRF52832, ESP32, 8051, Arduino, NodeMCU ESP8266, Zephyr RTOS,embedded debugging.
+- **PCB & Electronics:** Altium Designer, KiCad, Altium CircuitMaker, DipTrace, Proteus, Multisim, TINA, Schematic capture.
+- **Audio & Test:** Audio tone generation, codec integration, PDM microphones, HIT/functional testing, RF/antenna testing, impedance matching, low-noise power validation.
+- **Software & Engineering Tools:** MATLAB, LabVIEW/SCADA, CISCO Packet Tracer, Keil, Visual Studio Code, Sublime Text, AutoCAD, Blender, ArcGIS Pro, TASM.
+- **Additional:** IoT, signal processing fundamentals, embedded system design, robotics and automation, project coordination.
 
-## Tools and platforms
+## Academic projects
 
-- **Embedded systems** — nRF5340, nRF52832, ESP32, ESP8266, Arduino, Zephyr RTOS
-- **Circuit design and simulation** — Altium Designer, KiCad, Proteus, Multisim
-- **Measurement and control** — LabVIEW, MATLAB, hearing instrument testing, RF testing
+- **Remotely Operated Heavy Machinery using SCADA LabVIEW - Final Year Project:** Built a laser-cut crane controlled through a LabVIEW SCADA HMI and PS4 controller; used ESP32-based servo control and relayed onboard webcam video through Raspberry Pi/Raspbian.
+- **Agritech IoT Soil-Monitoring System:** Led IoT hardware work for a NodeMCU ESP8266-based soil-monitoring system measuring temperature, humidity, moisture, nitrogen, phosphorus, and potassium.
+- **Prosthetic Arm using EMG Sensor - Hackathon:** Developed a 3D-printed prosthetic-arm prototype using an EMG sensor, Arduino Uno, and servo motors.
+- **Smoke and Burglar Monitoring System:** Built a NodeMCU ESP8266 system using IR/smoke sensors and a buzzer, interfaced with LabVIEW SCADA for monitoring.
+- **Obstacle-Detecting Robot:** Developed an 8051-based obstacle detecting vehicle using an ultrasonic sensor and validated the circuit through Proteus simulation.
 
 ## Education
 
-**B.Tech. in Electronics and Telecommunication Engineering**  
-NMIMS, Mukesh Patel School of Technology Management & Engineering · 2025
+### NMIMS - Mukesh Patel School of Technology Management & Engineering
 
-As electrical department sub-head for Marlin Racing, I worked with the powertrain, braking and chassis teams to build an electric go-kart.
+*Aug 2025*
+
+Bachelor of Technology, Electronics and Telecommunication Engineering | CGPA: 3.63/4.00
+
+### Khar Education Society's Junior College of Science
+
+*Jul 2021*
+
+Higher Secondary Certificate (Class XII) | 88.67%
+
+## Leadership & activities
+
+### Marlin Racing Team - Sub-Head, Electrical Department
+
+*Jul 2023 -Sep 2024*
+
+- Collaborated across electrical, powertrain, braking, and chassis teams to build an electric go-kart from the ground up.
+
+### Sona Sarovar Trust - Volunteer
+
+*May 2022 - Jun 2022*
+
+- Taught and supported underprivileged children through community volunteering.
+
+## Courses & certifications
+
+**Udemy:** The Complete Python Developer | Blockchain A-Z | Arduino Step-by-Step | Crash Electronics and PCB Design | Power Electronics and Electrical Protection
