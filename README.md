@@ -2,7 +2,7 @@
 
 **Embedded Engineer · Audio Electronics · PCB Design**
 
-I design and test electronics for hearing and diagnostic devices. My work spans schematic capture, PCB layout, board bring-up and firmware integration. I’m particularly interested in how power supply noise affects audio performance.
+Electronics and Telecommunication Engineering graduate with hands-on experience in embedded systems, audio electronics, PCB design, low-noise power-management systems, RF/antenna testing, and hardware validation for medical audio devices.
 
 [LinkedIn](https://www.linkedin.com/in/omraviagrawal/)
 
