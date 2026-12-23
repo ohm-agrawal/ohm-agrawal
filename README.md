@@ -6,13 +6,33 @@ Electronics and Telecommunication Engineering graduate with hands-on experience 
 
 [LinkedIn](https://www.linkedin.com/in/omraviagrawal/)
 
-## Engineering experience
+## Professional experience
 
-At **WeHear Innovations**, I started as an electronics intern and moved into a Junior Embedded Engineer role in August 2025.
+### WeHear Innovations Private Limited - Junior Embedded Engineer
 
-- **Embedded audio** — I developed firmware for an audiometer prototype using the Nordic nRF5340 and Zephyr RTOS. I implemented tone generation and level controls, then integrated an external audio codec.
-- **Hardware design** — I designed boards with up to four layers and evaluated power supply noise, charging behaviour and battery temperature.
-- **Device testing** — I tested hearing instruments and worked with an RF laboratory to evaluate antenna performance and wireless range.
+*Aug 2025 - Present*
+
+- Designed and developed embedded hardware for medical audio products(lifestyle+diagnostics), including schematics, PCB layouts (up to 4 layers), gerber preparation, BOM review, board bring-up, debugging, and hardware/firmware integration.
+- Developed and validated a low-noise audiometer power-management/BMS platform: schematic and PCB layout, 2S-battery protection integration, charging/discharging and battery-temperature tests, Analog Devices LDO noise-profile evaluation, load-board integration, and power-rail validation.
+- Designed and brought up supporting evaluation hardware, including Texas Instruments TLV320ADC6120 ADC EVB and ASIC IC’s EVB boards; completed PCB layout/BOM work and manufacturing-file preparation for multiple boards.
+- Performed RF and antenna validation for behind-the-ear (BTE) hearing devices in coordination with an external RF laboratory, including frequency-offset tuning, range testing, calibrated-crystal testing, and component-level tuning support.
+- Executed Hearing Instrument Test (HIT), functional, graph-matching, and product-validation testing across RIC 8/16/32, ITE Prime/Optima, BTE devices, SafeBuds, WeConfig, and related applications.
+
+### WeHear Innovations Private Limited - Electronics Intern
+
+*Jan 2025 - Jul 2025*
+
+- Built an audiometer prototype around the nRF5340 Audio DK and implemented embedded firmware using Zephyr RTOS.
+- Generated pure audio tones and implemented frequency, decibel, and volume control; refined tone generation and debugged userinput control behavior for audiometric testing.
+- Integrated an external Texas Instruments TLV320AIC3104 audio codec with the nRF5340 platform, including driver-oriented datasheet study, codec debugging, board integration, and multi-frequency tone generation.
+- Completed Nordic Semiconductor training/certification coursework and applied low-level debugging, hardware bring-up, and embedded testing throughout the prototype cycle.
+
+### Perspectiwitty - IoT Engineer Intern
+
+*May 2024 - Jul 2024*
+
+- Integrated environmental and soil sensors for temperature, humidity, moisture, nitrogen, phosphorus, and potassium measurement into an IoT hardware platform for soil nutrient measurement and organized farming.
+- Supported hardware-to-server data transfer, database communication, edge-case handling, and output-accuracy checks.
 
 ## Selected academic projects
 
