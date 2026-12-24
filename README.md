@@ -42,15 +42,13 @@ Electronics and Telecommunication Engineering graduate with hands-on experience 
 - **Software & Engineering Tools:** MATLAB, LabVIEW/SCADA, CISCO Packet Tracer, Keil, Visual Studio Code, Sublime Text, AutoCAD, Blender, ArcGIS Pro, TASM.
 - **Additional:** IoT, signal processing fundamentals, embedded system design, robotics and automation, project coordination.
 
-## Academic projects
+## Embedded systems projects
 
-[Explore my embedded systems projects](https://github.com/ohm-agrawal/Embedded-Systems)
-
-- **Remotely Operated Heavy Machinery using SCADA LabVIEW - Final Year Project:** Built a laser-cut crane controlled through a LabVIEW SCADA HMI and PS4 controller; used ESP32-based servo control and relayed onboard webcam video through Raspberry Pi/Raspbian.
-- **Agritech IoT Soil-Monitoring System:** Led IoT hardware work for a NodeMCU ESP8266-based soil-monitoring system measuring temperature, humidity, moisture, nitrogen, phosphorus, and potassium.
-- **Prosthetic Arm using EMG Sensor - Hackathon:** Developed a 3D-printed prosthetic-arm prototype using an EMG sensor, Arduino Uno, and servo motors.
-- **Smoke and Burglar Monitoring System:** Built a NodeMCU ESP8266 system using IR/smoke sensors and a buzzer, interfaced with LabVIEW SCADA for monitoring.
-- **Obstacle-Detecting Robot:** Developed an 8051-based obstacle detecting vehicle using an ultrasonic sensor and validated the circuit through Proteus simulation.
+- **[Remote-controlled crane](https://github.com/ohm-agrawal/Embedded-Systems/tree/main/projects/remote-crane)** — LabVIEW sends servo commands over TCP/IP to an ESP32. A Raspberry Pi provides live video from the crane.
+- **[IoT soil monitoring system](https://github.com/ohm-agrawal/Embedded-Systems/tree/main/projects/soil-monitoring)** — A NodeMCU ESP8266 collects readings for temperature, humidity, soil moisture, nitrogen, phosphorus and potassium.
+- **[EMG-controlled prosthetic arm](https://github.com/ohm-agrawal/Embedded-Systems/tree/main/projects/emg-prosthetic-arm)** — An Arduino Uno uses muscle activity detected by an EMG sensor to control the servo motors of a 3D-printed arm.
+- **[Smoke and intrusion monitoring system](https://github.com/ohm-agrawal/Embedded-Systems/tree/main/projects/smoke-intrusion-monitor)** — A NodeMCU ESP8266 monitors infrared and smoke sensors. A buzzer provides a local alert, and LabVIEW displays sensor activity.
+- **[Obstacle-detecting robot](https://github.com/ohm-agrawal/Embedded-Systems/tree/main/projects/obstacle-detection)** — An 8051 microcontroller uses ultrasonic distance measurements to detect obstacles in the vehicle’s path. Circuit validation used Proteus simulation.
 
 ## Education
 
