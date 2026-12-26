@@ -47,8 +47,7 @@ Electronics and Telecommunication Engineering graduate with hands-on experience 
 - **[Remote-controlled crane](https://github.com/ohm-agrawal/Embedded-Systems/tree/main/projects/remote-crane)** — LabVIEW sends servo commands over TCP/IP to an ESP32. A Raspberry Pi provides live video from the crane.
 - **[IoT soil monitoring system](https://github.com/ohm-agrawal/Embedded-Systems/tree/main/projects/soil-monitoring)** — A NodeMCU ESP8266 reads soil temperature, moisture and NPK levels. A GPS receiver provides the sampling location.
 - **[EMG-controlled prosthetic arm](https://github.com/ohm-agrawal/Embedded-Systems/tree/main/projects/emg-prosthetic-arm)** — An Arduino Uno uses muscle activity detected by an EMG sensor to control the servo motors of a 3D-printed arm.
-- **[Smoke and intrusion monitoring system](https://github.com/ohm-agrawal/Embedded-Systems/tree/main/projects/smoke-intrusion-monitor)** — A NodeMCU ESP8266 monitors infrared and smoke sensors. A buzzer provides a local alert, and LabVIEW displays sensor activity.
-- **[Obstacle-detecting robot](https://github.com/ohm-agrawal/Embedded-Systems/tree/main/projects/obstacle-detection)** — An 8051 microcontroller uses ultrasonic distance measurements to detect obstacles in the vehicle’s path. Circuit validation used Proteus simulation.
+- **[Smoke and intrusion monitoring system](https://github.com/ohm-agrawal/Embedded-Systems/tree/main/projects/smoke-intrusion-monitor)** — A NodeMCU ESP8266 monitors the infrared sensor and activates a local buzzer. An Arduino reads the MQ-2 smoke sensor. LabVIEW receives intrusion data over TCP and smoke readings over a serial connection.
 
 ## Education
 
